@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="BÉNIN TECH LABS">
-  <meta property="og:image" content="assets/images/hero-bg.jpg">
+  <meta property="og:image" content="https://dev-chris06.github.io/site-entreprise/assets/images/hero-bg.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contact — BÉNIN TECH LABS">
   <meta name="twitter:description" content="Contactez l'équipe BÉNIN TECH LABS pour discuter de votre projet.">
@@ -33,14 +33,17 @@
       } catch (e) {}
     })();
   </script>
+  <link rel="canonical" href="https://dev-chris06.github.io/site-entreprise/contact.html">
+  <meta property="og:url" content="https://dev-chris06.github.io/site-entreprise/contact.html">
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu principal</a>
+  <p class="demo-notice">Projet de démonstration : entreprise, équipe, réalisations et coordonnées fictives. Aucun message ni candidature n’est envoyé.</p>
   <header class="nav--wrap">
     <nav class="nav container" role="navigation" aria-label="Navigation principale">
       <a class="brand" href="index.html"><img src="assets/logo.svg" alt="Logo BÉNIN TECH LABS" class="logo"></a>
       <button
-        class="nav-toggle"
+        class="nav-toggle" type="button" aria-controls="primary-navigation"
         aria-label="Ouvrir le menu"
         aria-expanded="false"
       >
@@ -48,7 +51,7 @@
         <span></span>
         <span></span>
       </button>
-      <ul class="nav-links" role="menubar" aria-label="Menu principal">
+      <ul class="nav-links" id="primary-navigation" aria-label="Menu principal">
         <li><a href="index.html">Accueil</a></li>
         <li><a href="about.html">À propos</a></li>
         <li><a href="services.html">Services</a></li>
@@ -68,7 +71,7 @@
   <main id="main" class="container contact-page">
     <section>
       <h1>Contactez notre équipe d'experts tech.</h1>
-      <p class="kv">Envoyez-nous un message et nous revenons vers vous rapidement.</p>
+      <p class="kv">Ce formulaire illustre la validation des champs. Il ne transmet aucune donnée.</p>
     </section>
 
     <section class="contact-grid">
@@ -104,19 +107,19 @@
 
         <div class="checkbox-row">
           <input id="consent" name="consent" type="checkbox" required aria-required="true" aria-describedby="consent-error">
-          <label for="consent">J'accepte que mes données soient utilisées pour me recontacter. <span class="required-star" aria-hidden="true">*</span></label>
+          <label for="consent">Je comprends que ce formulaire est une démonstration sans envoi. <span class="required-star" aria-hidden="true">*</span></label>
         </div>
         <p class="field-error" id="consent-error" hidden></p>
 
         <p class="form-status" id="formStatus" role="status" aria-live="polite" hidden></p>
 
-        <button id="contactSubmit" type="submit" class="btn btn-primary">Envoyer</button>
+        <button id="contactSubmit" type="submit" class="btn btn-primary">Tester le formulaire</button>
       </form>
 
       <aside class="contact-aside">
         <h2>Coordonnées</h2>
         <p>Carré 123, Cotonou, Bénin</p>
-        <p><a href="mailto:contact@benintechlabs.bj">contact@benintechlabs.bj</a></p>
+        <p><span>contact@benintechlabs.bj (exemple)</span></p>
         <p>+229 65 00 00 00</p>
         <h3>Horaires</h3>
         <p>Lun - Ven : 08:00 - 17:00</p>
@@ -133,7 +136,7 @@
       <div>
         <h4>Contact</h4>
         <p>Carré 123, Cotonou, Bénin</p>
-        <p><a href="mailto:contact@benintechlabs.bj">contact@benintechlabs.bj</a> · +229 65 00 00 00</p>
+        <p><span>contact@benintechlabs.bj (exemple)</span> · +229 65 00 00 00</p>
       </div>
       <div>
         <h4>Réseaux</h4>

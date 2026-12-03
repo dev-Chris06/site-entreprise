@@ -64,9 +64,8 @@ if (themeToggle) {
 
 initTheme();
 
-// Formulaire de contact — 100% frontend (pas de backend)
+// Formulaire de démonstration : validation locale, sans envoi ni stockage.
 const contactForm = document.querySelector("#contactForm");
-const contactSubmit = document.querySelector("#contactSubmit");
 const formStatus = document.querySelector("#formStatus");
 
 function setFieldError(input, errorEl, message) {
@@ -111,7 +110,7 @@ if (contactForm) {
 
     // Anti-spam : bot détecté → succès silencieux, rien n'est envoyé
     if (honeypot && honeypot.value.trim() !== "") {
-      setFormStatus("Message envoyé. Nous revenons vers vous rapidement.", "success");
+      setFormStatus("Démonstration : aucun message envoyé.", "success");
       contactForm.reset();
       return;
     }
@@ -161,43 +160,10 @@ if (contactForm) {
       return;
     }
 
-    // Simulation d'envoi + repli messagerie (aucun backend sur ce site)
-    if (contactSubmit) {
-      contactSubmit.disabled = true;
-      contactSubmit.textContent = "Envoi…";
-    }
-    const to = "contact@benintechlabs.bj";
-    const mailto =
-      "mailto:" + to +
-      "?subject=" + encodeURIComponent("[Site] " + subject.value.trim()) +
-      "&body=" + encodeURIComponent(
-        "Nom : " + name.value.trim() +
-        "\nEmail : " + email.value.trim() +
-        "\n\n" + message.value.trim()
-      );
-
-    window.setTimeout(() => {
-      if (contactSubmit) {
-        contactSubmit.disabled = false;
-        contactSubmit.textContent = "Envoyer";
-      }
-      contactForm.reset();
-      setFormStatus(
-        "Message préparé. Aucun backend n'est configuré : cliquez sur ce lien pour l'envoyer via votre messagerie : " + to,
-        "success"
-      );
-      // Lien mailto ajouté sous le statut pour finaliser l'envoi côté utilisateur
-      if (formStatus) {
-        const link = document.createElement("a");
-        link.href = mailto;
-        link.textContent = "Envoyer via ma messagerie";
-        link.style.display = "inline-block";
-        link.style.marginTop = "0.5rem";
-        formStatus.appendChild(document.createElement("br"));
-        formStatus.appendChild(link);
-        link.focus();
-      }
-    }, 700);
+    setFormStatus(
+      "Formulaire valide. Cette démonstration n’envoie aucun message et ne conserve pas les informations saisies.",
+      "success"
+    );
   });
 
   // Efface l'erreur du champ dès que l'utilisateur corrige
@@ -212,5 +178,23 @@ if (contactForm) {
         setFormStatus(null);
       }
     });
+  });
+}
+
+// La navigation mobile se referme après un choix ou avec Échap.
+if (btnToggle && navLinks) {
+  const closeMenu = () => {
+    navLinks.classList.remove("nav-open");
+    btnToggle.setAttribute("aria-expanded", "false");
+    btnToggle.setAttribute("aria-label", "Ouvrir le menu");
+  };
+  navLinks.addEventListener("click", (event) => {
+    if (event.target.closest("a")) closeMenu();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && navLinks.classList.contains("nav-open")) {
+      closeMenu();
+      btnToggle.focus();
+    }
   });
 }

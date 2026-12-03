@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: sitemap.xml
+Sitemap: https://dev-chris06.github.io/site-entreprise/sitemap.xml

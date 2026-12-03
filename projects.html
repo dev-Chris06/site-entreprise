@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="BÉNIN TECH LABS">
-  <meta property="og:image" content="assets/images/hero-bg.jpg">
+  <meta property="og:image" content="https://dev-chris06.github.io/site-entreprise/assets/images/hero-bg.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Projets — BÉNIN TECH LABS">
   <meta name="twitter:description" content="Projets et réalisations réalisés par BÉNIN TECH LABS.">
@@ -33,14 +33,17 @@
       } catch (e) {}
     })();
   </script>
+  <link rel="canonical" href="https://dev-chris06.github.io/site-entreprise/projects.html">
+  <meta property="og:url" content="https://dev-chris06.github.io/site-entreprise/projects.html">
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu principal</a>
+  <p class="demo-notice">Projet de démonstration : entreprise, équipe, réalisations et coordonnées fictives. Aucun message ni candidature n’est envoyé.</p>
   <header class="nav--wrap">
     <nav class="nav container" role="navigation" aria-label="Navigation principale">
       <a class="brand" href="index.html"><img src="assets/logo.svg" alt="Logo BÉNIN TECH LABS" class="logo"></a>
       <button
-        class="nav-toggle"
+        class="nav-toggle" type="button" aria-controls="primary-navigation"
         aria-label="Ouvrir le menu"
         aria-expanded="false"
       >
@@ -48,7 +51,7 @@
         <span></span>
         <span></span>
       </button>
-      <ul class="nav-links" role="menubar" aria-label="Menu principal">
+      <ul class="nav-links" id="primary-navigation" aria-label="Menu principal">
         <li><a href="index.html">Accueil</a></li>
         <li><a href="about.html">À propos</a></li>
         <li><a href="services.html">Services</a></li>
@@ -107,7 +110,7 @@
       <div>
         <h4>Contact</h4>
         <p>Carré 123, Cotonou, Bénin</p>
-        <p><a href="mailto:contact@benintechlabs.bj">contact@benintechlabs.bj</a> · +229 65 00 00 00</p>
+        <p><span>contact@benintechlabs.bj (exemple)</span> · +229 65 00 00 00</p>
       </div>
       <div>
         <h4>Réseaux</h4>

@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="BÉNIN TECH LABS">
-  <meta property="og:image" content="assets/images/hero-bg.jpg">
+  <meta property="og:image" content="https://dev-chris06.github.io/site-entreprise/assets/images/hero-bg.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="BÉNIN TECH LABS — L'innovation numérique au cœur de l'Afrique">
   <meta name="twitter:description" content="BÉNIN TECH LABS — Cabinet de consulting IT et développement logiciel sur mesure. Solutions web, mobile et cloud pour l'Afrique de l'Ouest.">
@@ -45,10 +45,13 @@
       } catch (e) {}
     })();
   </script>
+  <link rel="canonical" href="https://dev-chris06.github.io/site-entreprise/">
+  <meta property="og:url" content="https://dev-chris06.github.io/site-entreprise/">
 </head>
   <body>
   <a class="skip-link" href="#main">Aller au contenu principal</a>
-    <header class="nav--wrap">
+    <p class="demo-notice">Projet de démonstration : entreprise, équipe, réalisations et coordonnées fictives. Aucun message ni candidature n’est envoyé.</p>
+  <header class="nav--wrap">
       <nav
         class="nav container"
         role="navigation"
@@ -58,7 +61,7 @@
           <img src="assets/logo.svg" alt="Logo BÉNIN TECH LABS" class="logo" />
         </a>
         <button
-          class="nav-toggle"
+          class="nav-toggle" type="button" aria-controls="primary-navigation"
           aria-label="Ouvrir le menu"
           aria-expanded="false"
         >
@@ -66,7 +69,7 @@
           <span></span>
           <span></span>
         </button>
-        <ul class="nav-links" role="menubar" aria-label="Menu principal">
+        <ul class="nav-links" id="primary-navigation" aria-label="Menu principal">
           <li><a href="index.html">Accueil</a></li>
           <li><a href="about.html">À propos</a></li>
           <li><a href="services.html">Services</a></li>
